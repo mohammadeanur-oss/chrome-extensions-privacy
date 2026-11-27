@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Browser Extensions by Eanur</title>
+  <title>Privacy Policy - Smart Comment Replier for FB</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -16,78 +16,85 @@
     .container {
       max-width: 800px;
       margin: 40px auto;
-      padding: 32px;
+      padding: 36px;
       background: #ffffff;
       border-radius: 12px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.06);
     }
-    h1 { color: #0f172a; font-size: 28px; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px; }
-    h2 { color: #1e293b; font-size: 20px; margin-top: 28px; }
+    h1 { color: #0f172a; font-size: 26px; border-bottom: 2px solid #e2e8f0; padding-bottom: 14px; margin-top: 10px; }
+    h2 { color: #1e293b; font-size: 18px; margin-top: 26px; margin-bottom: 8px; }
     p, li { font-size: 15px; color: #475569; }
-    ul { padding-left: 20px; }
+    ul { padding-left: 22px; margin-top: 6px; }
+    li { margin-bottom: 6px; }
     .badge {
       display: inline-block;
       background: #e0f2fe;
       color: #0369a1;
-      padding: 4px 10px;
+      padding: 5px 12px;
       border-radius: 6px;
       font-size: 13px;
       font-weight: 600;
-      margin-bottom: 20px;
     }
     .contact-box {
       background: #f1f5f9;
-      padding: 16px;
+      padding: 18px;
       border-radius: 8px;
-      margin-top: 24px;
+      margin-top: 30px;
       border-left: 4px solid #10b981;
     }
     a { color: #0284c7; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .summary-card {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-radius: 8px;
+      padding: 16px;
+      margin: 20px 0;
+    }
+    .summary-card p { color: #065f46; margin: 0; font-size: 14px; }
   </style>
 </head>
 <body>
   <div class="container">
     <span class="badge">Chrome Web Store Policy Compliant</span>
-    <h1>Privacy Policy for Browser Extensions</h1>
+    <h1>Privacy Policy for Smart Comment Replier for FB</h1>
     <p><strong>Last Updated:</strong> November 2026</p>
     
-    <p>This Privacy Policy explains how our Chrome extensions collect, use, and protect your information. This policy applies to all browser extensions published by <strong>Eanur RU</strong>, including:</p>
+    <div class="summary-card">
+      <p><strong>Summary:</strong> <em>Smart Comment Replier for FB</em> is a productivity automation extension running exclusively in your browser. It does NOT collect browsing history, Facebook passwords, private messages, cookies, or credit cards. All automation is executed locally under your direct supervision.</p>
+    </div>
+
+    <h2>1. Single Purpose &amp; Functionality</h2>
+    <p><strong>Smart Comment Replier for FB</strong> is designed with a single purpose: to assist page admins and community managers in automatically replying to public comments on Facebook posts and Facebook groups. The extension interacts with Facebook pages strictly on the client side inside the user's active browser window, using user-defined reply templates and delay intervals.</p>
+
+    <h2>2. Data Collection &amp; Usage</h2>
+    <p>We believe in strict data minimization. Here is exactly what data is handled:</p>
     <ul>
-      <li><strong>Smart Comment Replier for FB</strong></li>
-      <li><strong>Smart WA Sender &amp; Number Extractor</strong></li>
-      <li><strong>Group Assistant Pro for Facebook™</strong></li>
-      <li><strong>Friend Messenger Assistant for FB</strong></li>
-      <li><strong>MCQ Auto Filler for SurveyHeart</strong></li>
+      <li><strong>User-Configured Settings &amp; Templates:</strong> Your reply templates (e.g. <code>{name}</code> tags, Spintax variants), delay limits, and skip rules are stored <strong>strictly locally</strong> in your browser using the official <code>chrome.storage.local</code> API. This data never leaves your device.</li>
+      <li><strong>License Verification Data:</strong> When activating a free trial or entering a license key, the user inputs their Name, WhatsApp phone number, and Gmail address. This info is transmitted over an encrypted TLS/HTTPS connection to our secure Google Apps Script licensing backend to validate the license and record activation date.</li>
+      <li><strong>No Personal Facebook Data:</strong> The extension does <strong>NEVER</strong> access, read, collect, save, or transmit your Facebook login credentials, account passwords, personal chats, friends lists, session cookies, payment cards, or external browsing history.</li>
     </ul>
 
-    <h2>1. Single Purpose &amp; Data Processing</h2>
-    <p>Our extensions are designed solely as client-side productivity utilities to assist users in automating repetitive manual workflows (such as replying to customer comments, sending customer messages, organizing groups, auto-filling quiz builders, and managing contacts). All interactions with web pages are executed <strong>locally inside your browser session</strong>.</p>
-
-    <h2>2. What Information We Collect</h2>
+    <h2>3. How We Protect Your Data</h2>
     <ul>
-      <li><strong>Account &amp; License Information:</strong> When you activate or register for a 3-day free trial or enter a license key, you provide your Full Name, WhatsApp phone number, and Gmail address. This information is securely transmitted via encrypted HTTPS solely to our Google Apps Script verification server to validate your subscription, issue license keys, and authenticate device access.</li>
-      <li><strong>Local Storage:</strong> Extensions store user preferences, temporary state, message templates, and activation status locally using the standard <code>chrome.storage.local</code> API. This data stays entirely on your device.</li>
-      <li><strong>No Browsing History or Credentials:</strong> We <strong>NEVER</strong> collect, log, track, or transmit your passwords, payment card details, chat logs, private messages, cookies, or general web browsing history.</li>
+      <li>All licensing verification requests are sent through encrypted HTTPS protocols.</li>
+      <li>We do <strong>NEVER</strong> sell, rent, lease, or monetize user data to third-party data brokers, marketing agencies, or advertisers.</li>
+      <li>No analytics tracking or invasive behavioral tracking scripts are included in the extension package.</li>
     </ul>
 
-    <h2>3. How We Use and Protect Your Data</h2>
+    <h2>4. Third-Party Disclaimer</h2>
+    <p>This extension is an independent tool developed by Eanur RU and is <strong>not</strong> sponsored, endorsed, administered by, or affiliated with Meta Platforms, Inc. or Facebook™.</p>
+
+    <h2>5. User Control &amp; Data Deletion</h2>
+    <p>You have full control over your data:</p>
     <ul>
-      <li>Your data is used <strong>strictly</strong> for software license validation, trial period tracking, and customer support.</li>
-      <li>We <strong>NEVER</strong> sell, rent, monetize, or share your data with data brokers, advertisers, or unauthorized third parties.</li>
-      <li>All API communications with our verification server are encrypted over TLS/HTTPS.</li>
+      <li>All local data and preferences are permanently deleted immediately if you remove the extension from Chrome (via <code>chrome://extensions</code>).</li>
+      <li>To request deletion of your license activation registration from our license database, you can contact the developer directly via email or WhatsApp below.</li>
     </ul>
-
-    <h2>4. Third-Party Services &amp; Disclaimers</h2>
-    <p>Our extensions interact with third-party web services (such as Facebook, WhatsApp Web, and SurveyHeart) only as directed by the user through explicit user actions in the extension interface.</p>
-    <p><em>Disclaimer: These extensions are independently developed and are not affiliated with, authorized, maintained, sponsored, or endorsed by Meta Platforms, Inc. (Facebook, WhatsApp), SurveyHeart, or Google LLC.</em></p>
-
-    <h2>5. User Rights &amp; Data Deletion</h2>
-    <p>You can remove all locally stored data at any time simply by uninstalling the extension from your browser (via <code>chrome://extensions</code>). If you wish to have your license registration details deleted from our customer database, please contact us below.</p>
 
     <div class="contact-box">
-      <h3 style="margin-top:0; color:#0f172a;">Contact &amp; Support</h3>
-      <p>If you have any questions or requests regarding your privacy, please contact the developer:</p>
+      <h3 style="margin-top:0; color:#0f172a;">Developer Contact &amp; Support</h3>
+      <p>If you have any questions or inquiries regarding this Privacy Policy, please reach out to us:</p>
       <p>
         <strong>Developer:</strong> Eanur RU<br>
         <strong>Email:</strong> <a href="mailto:mohammadeanur@gmail.com">mohammadeanur@gmail.com</a><br>
